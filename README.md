@@ -1,11 +1,19 @@
-# Your contribution graph art
+# Contribution graph art
 
-This repository paints your GitHub contribution graph. It's empty for now.
+The commits in this repository are generated. They decorate my GitHub
+contribution graph and don't represent real work. Delete this repository to
+remove them.
 
-1. Open [Graph Painter](https://hmcelik.github.io/graph-painter/) and make a drawing.
-2. Enter your username and this repository's name, then choose **Send to GitHub**.
-3. Create the issue that opens. This repository paints your drawing and closes the issue.
+## 2021
 
-To add to it later, load the drawing on the site first, then send it again. To start over, delete this repository and create a new one.
+```text
+4.4.4.4.4.4.4.4.4.4.4..44.44..4.4.4.4.4.4.4.4.4.4.4
+.2.2.2.2.2.2.2.2.2.2..4334334..2.2.2.2.2.2.2.2.2.2.
+4.4.4.4.4.4.4.4.4.4.4.4333334.4.4.4.4.4.4.4.4.4.4.4
+.2.2.2.2.2.2.2.2.2.2..4333334..2.2.2.2.2.2.2.2.2.2.
+4.4.4.4.4.4.4.4.4.4.4..43334..4.4.4.4.4.4.4.4.4.4.4
+.2.2.2.2.2.2.2.2.2.2.2..434..2.2.2.2.2.2.2.2.2.2.2.
+4.4.4.4.4.4.4.4.4.4.4.4..4..4.4.4.4.4.4.4.4.4.4.4.4
+```
 
-Keep this repository public so the site can load your earlier drawings.
+Painted with [Graph Painter](https://hmcelik.github.io/graph-painter/).
