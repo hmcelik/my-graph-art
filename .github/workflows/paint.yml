@@ -1,0 +1,27 @@
+name: Paint
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      drawing:
+        description: Drawing code from Graph Painter
+        required: true
+permissions:
+  contents: write
+  issues: write
+concurrency: paint
+jobs:
+  paint:
+    # Anyone can open an issue on a public repository, so only listen to its owner.
+    if: github.event_name == 'workflow_dispatch' || (github.event.issue.user.id == github.event.repository.owner.id && contains(github.event.issue.body, 'GP1-'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: hmcelik/graph-painter@v1
+        with:
+          drawing: ${{ inputs.drawing }}
